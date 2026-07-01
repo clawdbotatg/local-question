@@ -1,0 +1,22 @@
+# Python virtual environment (created during install — never commit)
+venv/
+q-web/venv/
+__pycache__/
+*.pyc
+
+# Local runtime scratch files
+/tmp/qtalk*
+*.wav
+*.raw
+*.progress
+
+# Whisper model weights (downloaded during install — too big / not source)
+*.bin
+
+# macOS
+.DS_Store
+
+# Secrets — never commit. This project needs NONE, but guard anyway.
+.env
+*.key
+*.pem

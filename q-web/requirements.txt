@@ -1,0 +1,4 @@
+ollama
+ddgs
+beautifulsoup4
+lxml
